@@ -1,6 +1,6 @@
 # FLAC
 
-The FLAC extension provides encoding, decoding, and metadata writing functionality for the [Free Lossless Audio Codec](https://xiph.org/flac/). It is a front-end for the reference libFLAC. On Windows, AudioWorks includes 32-bit and 64-bit compiles of libFLAC version 1.3.2.
+A managed wrapper for the reference implementation of the [Free Lossless Audio Codec](https://xiph.org/flac/). On Windows, AudioWorks includes 32-bit and 64-bit compiles of libFLAC version 1.3.2.
 
 ## Encoder settings
 The encoder defaults mirror those of the reference command-line tool.
