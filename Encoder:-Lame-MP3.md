@@ -5,15 +5,20 @@ Lame is considered the highest quality MP3 encoder available. MP3 is probably th
 ## Encoder settings
 The default settings aim for [perceptual transparency](http://wiki.hydrogenaud.io/index.php?title=Transparency), rather than a specific compression ratio. These defaults therefore differ from the reference encoder (lame.exe on Windows), which uses a constant bitrate of 128 by default (largely for legacy reasons). The reference encoder also writes ID3 version 1 tags by default, while AudioWorks always writes a version 2 tag since support is nearly ubiquitous.
 
-### BitRate
-Default: 128 for 44.1 kHz stereo, 64 for mono (8 = smallest, 320 = largest)
+### VBRQuality
+Default: 3 (9 = lowest quality / smallest files, 0 = highest quality / largest files)
 
-Sets the desired bit rate, in kilobits per second. As MP3 is a lossy format, this affects both the resulting file size and the audio quality. By default this sets the average bit rate, which means that individual frames may be larger or smaller as needed. To force a constant bit rate, use the ForceCBR setting.
+Sets the desired quality level, with lower numbers meaning higher quality (and larger files). 3 is generally considered transparent to most listeners, on all but the most problematic samples.
+
+### BitRate
+Default: none (8 = lowest quality / smallest files, 320 = highest quality / largest files)
+
+Sets a desired bit rate (in kilobits per second) rather than a quality level. By default this sets the average bit rate, which means that individual frames may be larger or smaller as needed. To force a constant bit rate, also set the ForceCBR setting.
 
 ### ForceCBR
 Default: false
 
-Used in conjunction with BitRate, enabling this setting forces each and every frame to be encoded at the same bit rate. This almost always negatively affects sound quality, but may be necessary in certain specialized cases.
+Only valid when used in conjunction with with BitRate. Enabling this setting forces each and every frame to be encoded at the same bit rate. This almost always negatively affects sound quality, but may be necessary in certain specialized cases.
 
 ### TagVersion
 Default: 2.3 (Accepted values: 2.3, 2.4)
