@@ -1,6 +1,4 @@
-# Lame MP3
-
-The Lame MP3 extension provides encoding and metadata writing functionality for the [Lame MP3 Encoder](http://lame.sourceforge.net/). It is a front-end for the reference libmp3lame, and depends on the ID3 extension for metadata encoding. On Windows, AudioWorks includes 32-bit and 64-bit compiles of libmp3lame version 3.100.
+A managed wrapper for the [Lame MP3 Encoder](http://lame.sourceforge.net/). On Windows, AudioWorks includes 32-bit and 64-bit compiles of libmp3lame version 3.100.
 
 Lame is considered the highest quality MP3 encoder available. MP3 is probably the most common and supported audio format in existence, but is technologically inferior to newer lossy formats such as AAC (which reaches acceptable quality at lower bit rates).
 
