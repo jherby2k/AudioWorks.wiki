@@ -8,29 +8,29 @@ The default settings aim for [perceptual transparency](http://wiki.hydrogenaud.i
 ### VBRQuality
 Default: 3 (9 = lowest quality / smallest files, 0 = highest quality / largest files)
 
-Sets the desired quality level, with lower numbers meaning higher quality (and larger files). 3 is generally considered transparent to most listeners, on all but the most problematic samples.
+Sets the desired quality level, with lower numbers meaning higher quality (and larger files). 3 is generally considered transparent to most listeners, on all but the most problematic samples. Ignored if BitRate is also specified.
 
 ### BitRate
 Default: none (8 = lowest quality / smallest files, 320 = highest quality / largest files)
 
-Sets a desired bit rate (in kilobits per second) rather than a quality level. By default this sets the average bit rate, which means that individual frames may be larger or smaller as needed. To force a constant bit rate, also set the ForceCBR setting.
+Sets a desired bit rate (in kilobits per second) rather than a quality level. By default this sets the average bit rate, which means that individual frames may be larger or smaller as needed. To force a constant bit rate, also set ForceCBR to true.
 
 ### ForceCBR
-Default: false
+Default: false (Accepted values: true, false)
 
-Only valid when used in conjunction with with BitRate. Enabling this setting forces each and every frame to be encoded at the same bit rate. This almost always negatively affects sound quality, but may be necessary in certain specialized cases.
+Enabling this setting forces each and every frame to be encoded at the same bit rate. This almost always negatively affects sound quality, but may be necessary in certain specialized cases. Only valid when used in conjunction with BitRate.
 
 ### TagVersion
 Default: 2.3 (Accepted values: 2.3, 2.4)
 
-The ID3 tag version to use. 2.3 is the most compatible. iTunes writes version 2.4 tags by default, but can read both. Windows Explorer supports version 2.4 tags as of Windows 10 version 1703.
+The ID3 tag version to use. 2.3 is the most compatible. iTunes writes version 2.4 tags by default, but can read both. Windows Explorer supports version 2.4 tags as of Windows 10 version 1703. Ignored if there is no metadata to write.
 
 ### TagEncoding
 Default: Latin1 (Accepted values: Latin1, UTF16)
 
-The text encoding used within the ID3 tag. Latin1 is an 8-bit (extended ASCII) character set (more accurately [Windows-1252](https://en.wikipedia.org/wiki/Windows-1252)) suitable for metadata in the Latin alphabet. UTF16 is a 16-bit encoding that supports almost all characters, but may not be supported on all devices.
+The text encoding used within the ID3 tag. Latin1 is an 8-bit (extended ASCII) character set (more accurately [Windows-1252](https://en.wikipedia.org/wiki/Windows-1252)) suitable for metadata in the Latin alphabet. UTF16 is a 16-bit encoding that supports almost all characters, but may not be supported on all devices. Ignored if there is no metadata to write.
 
 ### TagPadding
-Default: 0 (disabled)
+Default: 0 (0 = disabled, 268435456 = maximum)
 
-The amount of padding (in bytes) added to the beginning of the file. Padding allows for the later addition of metadata without having the re-write the entire file.
+The amount of padding (in bytes) added to the beginning of the file. Padding allows for the later addition of metadata without having the re-write the entire file. The entire tag cannot exceed 256 MB, including padding, so the provided value will be reduced if necessary. Ignored if there is no metadata to write.
