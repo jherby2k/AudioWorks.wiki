@@ -1,0 +1,26 @@
+A managed wrapper for the [Ogg Vorbis Encoder](https://xiph.org/vorbis/doc/). On Windows, AudioWorks includes 32-bit and 64-bit compiles of libvorbis 1.3.5, with the aoTuV beta6.03 tuning enhancements.
+
+Ogg Vorbis is an open-source lossy codec managed by the [Xiph.Org Foundation](http://xiph.org). It is somewhat common, although hardware support is limited. It is considered technologically inferior to Xiph.Org's own newer Opus codec.
+
+## Encoder settings
+The default settings aim for [perceptual transparency](http://wiki.hydrogenaud.io/index.php?title=Transparency). The default quality level (5) differs from the reference encoder (oggenc.exe on Windows), which uses a default quality of 3.
+
+### Quality
+Default: 5 (-1 = lowest quality / smallest files, 10 = highest quality / largest files)
+
+Sets the desired quality level. 5 is generally considered transparent to most listeners, on all but the most problematic samples. Ignored if BitRate is also specified.
+
+### BitRate
+Default: none (32 = lowest quality / smallest files, 500 = highest quality / largest files)
+
+Sets a desired bit rate (in kilobits per second) rather than a quality level. By default this still uses an unconstrained variable bit rate by default. See the Managed option for more detail.
+
+### Managed
+Default: false (Accepted values: true, false)
+
+Enabling this setting instructs the encoder to apply constrains to the bit rate. This tends to both slow down encoding and negatively affect sound quality, but may be necessary in certain specialized cases. Only valid when used in conjunction with BitRate.
+
+### SerialNumber
+Default: random (Accepted values: any 32-bit number)
+
+Ogg files contain a randomly-generated serial number by default. This option allows you to override the serial number with a known value. This is usually only useful for testing purposes.
