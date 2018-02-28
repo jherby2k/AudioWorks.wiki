@@ -1,4 +1,4 @@
-A managed wrapper for the Apple MP4 AAC Encoder distributed as part of [iTunes](https://www.apple.com/itunes/). On Windows, AudioWorks requires iTunes (or, at minimum, the Apple Application Support package, which can be extracted from the iTunes installer using a tool such as 7-Zip). This encoder is not available on Linux.
+A managed wrapper for the Apple MP4 AAC Encoder. On Windows, AudioWorks requires [iTunes](https://www.apple.com/itunes/) (or, at minimum, the Apple Application Support package, which can be extracted from the iTunes installer using a tool such as 7-Zip). This encoder is not available on Linux.
 
 The iTunes AAC encoder is considered one of the highest quality AAC encoders available. MP4 AAC is widely supported, and is an excellent choice for lossy compression.
 
