@@ -11,7 +11,7 @@ Default: 5 (-1 = lowest quality / smallest files, 10 = highest quality / largest
 Sets the desired quality level. 5 is generally considered transparent to most listeners, on all but the most problematic samples. Ignored if BitRate is also specified.
 
 ### BitRate
-Default: none (32 = lowest quality / smallest files, 500 = highest quality / largest files)
+Default: none (45 = lowest quality / smallest files, 500 = highest quality / largest files)
 
 Sets a desired bit rate (in kilobits per second) rather than a quality level. By default this still uses an unconstrained variable bit rate by default. See the Managed option for more detail.
 
