@@ -22,6 +22,11 @@ Default: Constrained (Accepted values: Constrained, Average, Constant)
 
 Specifies the method by which a target bit rate is achieved. Normally a constrained bit rate achieves the highest quality. Average and Constant bit rates should typically be used only for certain specialized cases. Only valid when used in conjunction with BitRate.
 
+### ApplyGain
+Default: none (Accepted values: Track, Album)
+
+Applies ReplayGain adjustments directly to the encoded audio, attenuating or amplifying as necessary. When amplifying, the gain will never be increased beyond digital full scale, to avoid clipping. Ignored if ReplayGain metadata is not present.
+
 ### Padding
 Default: 2048 (0 = disabled, 16775369 = maximum)
 
