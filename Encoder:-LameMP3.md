@@ -23,7 +23,7 @@ Enabling this setting forces each and every frame to be encoded at the same bit 
 ### ApplyGain
 Default: none (Accepted values: Track, Album)
 
-Applies ReplayGain adjustments directly to the encoded audio, attenuating or amplifying as necessary. When amplifying, the gain will never be increased beyond digital full scale, to avoid clipping. Ignored if ReplayGain metadata is not present.
+Applies ReplayGain adjustments directly to the encoded audio, attenuating or amplifying as necessary. Useful when you want to affect playback on a device that is not directly ReplayGain-compatible. When amplifying, the gain will never be increased beyond digital full scale, to avoid clipping. Ignored if ReplayGain metadata is not present.
 
 ### TagVersion
 Default: 2.3 (Accepted values: 2.3, 2.4)
