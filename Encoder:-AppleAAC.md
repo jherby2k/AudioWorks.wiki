@@ -25,7 +25,7 @@ Specifies the method by which a target bit rate is achieved. Normally a constrai
 ### ApplyGain
 Default: none (Accepted values: Track, Album)
 
-Applies ReplayGain adjustments directly to the encoded audio, attenuating or amplifying as necessary. When amplifying, the gain will never be increased beyond digital full scale, to avoid clipping. Ignored if ReplayGain metadata is not present.
+Applies ReplayGain adjustments directly to the encoded audio, attenuating or amplifying as necessary. Useful when you want to affect playback on a device that is not directly ReplayGain-compatible. When amplifying, the gain will never be increased beyond digital full scale, to avoid clipping. Ignored if ReplayGain metadata is not present.
 
 ### Padding
 Default: 2048 (0 = disabled, 16775369 = maximum)
