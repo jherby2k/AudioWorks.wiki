@@ -20,6 +20,11 @@ Default: false (Accepted values: true, false)
 
 Enabling this setting instructs the encoder to apply constrains to the bit rate. This tends to both slow down encoding and negatively affect sound quality, but may be necessary in certain specialized cases. Only valid when used in conjunction with BitRate.
 
+### ApplyGain
+Default: none (Accepted values: Track, Album)
+
+Applies ReplayGain adjustments directly to the encoded audio, attenuating or amplifying as necessary. When amplifying, the gain will never be increased beyond digital full scale, to avoid clipping. Ignored if ReplayGain metadata is not present.
+
 ### SerialNumber
 Default: random (Accepted values: any 32-bit number)
 
