@@ -20,6 +20,11 @@ Default: false (Accepted values: true, false)
 
 Enabling this setting forces each and every frame to be encoded at the same bit rate. This almost always negatively affects sound quality, but may be necessary in certain specialized cases. Only valid when used in conjunction with BitRate.
 
+### ApplyGain
+Default: none (Accepted values: Track, Album)
+
+Applies ReplayGain adjustments directly to the encoded audio, attenuating or amplifying as necessary. When amplifying, the gain will never be increased beyond digital full scale, to avoid clipping. Ignored if ReplayGain metadata is not present.
+
 ### TagVersion
 Default: 2.3 (Accepted values: 2.3, 2.4)
 
