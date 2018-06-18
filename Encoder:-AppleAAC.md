@@ -22,6 +22,11 @@ Default: Constrained (Accepted values: Constrained, Average, Constant)
 
 Specifies the method by which a target bit rate is achieved. Normally a constrained bit rate achieves the highest quality. Average and Constant bit rates should typically be used only for certain specialized cases. Only valid when used in conjunction with BitRate.
 
+### Padding
+Default: 2048 (0 = disabled, 16775369 = maximum)
+
+The amount of padding (in bytes) added to the beginning of the file. Padding allows for the later addition of metadata without having the re-write the entire file. 2048 bytes matches iTunes' behavior.
+
 ### CreationTime
 Default: None (Accepted values: Any valid DateTime)
 
