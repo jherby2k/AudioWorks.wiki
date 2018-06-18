@@ -31,6 +31,6 @@ Default: Latin1 (Accepted values: Latin1, UTF16)
 The text encoding used within the ID3 tag. Latin1 is an 8-bit (extended ASCII) character set (interpreted as [Windows-1252](https://en.wikipedia.org/wiki/Windows-1252) by convention) suitable for metadata in the Latin alphabet. UTF16 is a 16-bit encoding that supports almost all characters, but may not be supported on all devices. Ignored if there is no metadata to write.
 
 ### TagPadding
-Default: 0 (0 = disabled, 268435456 = maximum)
+Default: 2048 (0 = disabled, 16775369 = maximum)
 
-The amount of padding (in bytes) added to the beginning of the file. Padding allows for the later addition of metadata without having the re-write the entire file. The entire tag cannot exceed 256 MB, including padding, so the provided value will be reduced if necessary. Ignored if there is no metadata to write.
+The amount of padding (in bytes) added to the beginning of the file. Padding allows for the later addition of metadata without having the re-write the entire file. 2048 bytes matches iTunes' behavior. The entire tag cannot exceed 256 MB, including padding, so the provided value will be reduced if necessary. Ignored if there is no metadata to write, as an ID3 tag must contain at least one frame.
