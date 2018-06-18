@@ -3,7 +3,7 @@ A managed wrapper for the [Lame MP3 Encoder](http://lame.sourceforge.net/). On W
 Lame is considered the highest quality MP3 encoder available. MP3 is probably the most common and supported audio format in existence, but is technologically inferior to newer lossy formats such as AAC (which reaches acceptable quality at lower bit rates).
 
 ## Encoder settings
-The default settings aim for [perceptual transparency](http://wiki.hydrogenaud.io/index.php?title=Transparency), rather than a specific compression ratio. These defaults therefore differ from the reference encoder (lame.exe on Windows), which uses a constant bitrate of 128 by default (largely for legacy reasons). The reference encoder also writes ID3 version 1 tags by default, while AudioWorks always writes a version 2 tag (since support is nearly ubiquitous in 2018).
+The default settings aim for [perceptual transparency](http://wiki.hydrogenaud.io/index.php?title=Transparency), rather than a specific compression ratio. These defaults therefore differ from the reference encoder (lame.exe on Windows), which uses a constant bitrate of 128 by default (largely for legacy reasons). The reference encoder also writes ID3 version 1 tags by default, while AudioWorks only writes a version 2 tag (since support is nearly ubiquitous in 2018).
 
 ### VBRQuality
 Default: 3 (9 = lowest quality / smallest files, 0 = highest quality / largest files)
