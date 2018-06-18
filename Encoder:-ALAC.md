@@ -4,6 +4,11 @@ As a lossless format, ALAC is comparable to FLAC in compression ratio. It is som
 
 ## Encoder settings
 
+### Padding
+Default: 2048 (0 = disabled, 16775369 = maximum)
+
+The amount of padding (in bytes) added to the beginning of the file. Padding allows for the later addition of metadata without having the re-write the entire file. 2048 bytes matches iTunes' behavior.
+
 ### CreationTime
 Default: None (Accepted values: Any valid DateTime)
 
