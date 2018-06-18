@@ -23,7 +23,7 @@ Enabling this setting instructs the encoder to apply constrains to the bit rate.
 ### ApplyGain
 Default: none (Accepted values: Track, Album)
 
-Applies ReplayGain adjustments directly to the encoded audio, attenuating or amplifying as necessary. When amplifying, the gain will never be increased beyond digital full scale, to avoid clipping. Ignored if ReplayGain metadata is not present.
+Applies ReplayGain adjustments directly to the encoded audio, attenuating or amplifying as necessary. Useful when you want to affect playback on a device that is not directly ReplayGain-compatible. When amplifying, the gain will never be increased beyond digital full scale, to avoid clipping. Ignored if ReplayGain metadata is not present.
 
 ### SerialNumber
 Default: random (Accepted values: any 32-bit number)
