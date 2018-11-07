@@ -1,13 +1,27 @@
 This is a list of API changes and improvements versus PowerShell Audio.
 
-### API Changes
+## Cmdlet Changes
+We reduced the number of cmdlets by focusing on those that consume and emit audiofile objects.
 
-### Improvements
-* Supports .NET Core 2.1+, in addition to the full .NET Framework
-* Supports PowerShell Core 6.1+, in addition to Windows PowerShell 5.1
+### Removed or Replaced Cmdlets
+* `Clear-AudioFileMetadata` (replaced with `Clear-AudioMetadata`)
+* `Convert-AudioCoverArt`
+* `Convert-AudioFileCoverArt`
+* `Copy-AudioFile`
+* `Export-AudioFileCoverArt`
+* `Get-AudioFileCoverArt`
+* `Get-AudioFileMetadata` (replaced with `Get-AudioMetadata`)
+* `Save-AudioFileMetadata`
+* `Set-AudioFileCoverArt`
+* `Set-AudioFileMetadata` (replaced with `Set-AudioMetadata`)
+
+### API Changes
+* `Export-AudioFile`'s `-Settings` parameter has been replaced with encoder-specific dynamic parameters
+* `Save-AudioMetadata`'s `-Settings' parameter has been replaced with dynamic parameters that are made available by setting the `-Format` switch
+
+## Improvements
+* Runs on PowerShell Core 6.1+ (Windows, MacOS and Linux), in addition to Windows PowerShell 5.1
 * Faster Wave decoding
 
-### Bug Fixes
-* Corrected ReplayGain 2.0 analysis results
-
-### Removed Features
+## Bug Fixes
+* Corrected ReplayGain 2.0 album results
