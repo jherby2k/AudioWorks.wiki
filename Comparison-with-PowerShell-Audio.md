@@ -18,6 +18,7 @@ We reduced the number of cmdlets by focusing on those that consume and emit audi
 ### API Changes
 * Replaced `Export-AudioFile`'s `-Settings` parameter with encoder-specific dynamic parameters
 * Replaced `Save-AudioMetadata`'s `-Settings' parameter with dynamic parameters you can access by setting the `-Format` switch
+* `Measure-AudioFile` now does ReplayGain 2.0 (EBU R.128-based) by default; ReplayGain 1.0 is no longer available.
 
 ## Improvements
 * Runs on PowerShell Core 6.1+ (Windows, MacOS and Linux), in addition to Windows PowerShell 5.1
