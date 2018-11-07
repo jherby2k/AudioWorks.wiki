@@ -16,8 +16,8 @@ We reduced the number of cmdlets by focusing on those that consume and emit audi
 * `Set-AudioFileMetadata` (replaced with `Set-AudioMetadata`)
 
 ### API Changes
-* `Export-AudioFile`'s `-Settings` parameter has been replaced with encoder-specific dynamic parameters
-* `Save-AudioMetadata`'s `-Settings' parameter has been replaced with dynamic parameters that are made available by setting the `-Format` switch
+* Replaced `Export-AudioFile`'s `-Settings` parameter with encoder-specific dynamic parameters
+* Replaced `Save-AudioMetadata`'s `-Settings' parameter with dynamic parameters you can access by setting the `-Format` switch
 
 ## Improvements
 * Runs on PowerShell Core 6.1+ (Windows, MacOS and Linux), in addition to Windows PowerShell 5.1
