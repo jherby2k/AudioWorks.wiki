@@ -1,7 +1,7 @@
 This is a list of API changes and improvements versus PowerShell Audio.
 
 ## Cmdlet Changes
-We reduced the number of cmdlets by focusing on those that consume and emit audiofile objects.
+We reduced the number of cmdlets by focusing on those that consume and emit AudioFile objects.
 
 ### Removed or Replaced Cmdlets
 * `Clear-AudioFileMetadata` (replaced with `Clear-AudioMetadata`)
