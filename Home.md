@@ -1,1 +1,9 @@
-Welcome to the AudioWorks wiki!
+This Wiki provides documentation for the AudioWorks APIs.
+
+For help with the **AudioWorks.Commands** PowerShell module, use the `Get-Help` cmdlet:
+
+```powershell
+Get-Help about_AudioWorks.Commands
+```
+
+[Online cmdlet documentation is also available](https://github.com/jherby2k/AudioWorks/tree/master/AudioWorks/src/AudioWorks.Commands/docs)
