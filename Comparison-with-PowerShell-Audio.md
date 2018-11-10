@@ -45,7 +45,7 @@ Wave|357%
 FLAC|50%
 ALAC|36%
 
-(Performance comparisons done on 64-bit Windows 10 build 17763, with an Intel Core i7-4770, 16 GB of RAM and SSD storage)
+(Performance comparisons done on PowerShell 6.1 (x64), Windows 10 build 17763, with an Intel Core i7-4770, 16 GB of RAM and SSD storage)
 
 ## Bug Fixes
 * Corrected ReplayGain 2.0 album results
