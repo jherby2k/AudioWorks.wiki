@@ -33,17 +33,17 @@ We reduced the number of cmdlets by focusing on those that consume and emit Audi
 
 from|to Wave|to FLAC|to ALAC|to MP3|to AAC|to Vorbis
 -|-|-|-|-|-|-
-Wave|368%|118%|37%|29%|20%|54%
-FLAC|67%|-31%|8%|20%|15%|45%
-ALAC|62%|-28%|1%|38%|17%|45%
+Wave|610%|118%|31%|35%|20%|51%
+FLAC|107%|-29%|7%|19%|15%|43%
+ALAC|61%|-28%|2%|35%|15%|47%
 
 * Faster analysis:
 
 from|ReplayGain 2.0
 -|-
-Wave|379%
-FLAC|36%
-ALAC|21%
+Wave|357%
+FLAC|50%
+ALAC|36%
 
 (Performance comparisons done on 64-bit Windows 10 build 17763, with an Intel Core i7-4770, 16 GB of RAM and SSD storage)
 
