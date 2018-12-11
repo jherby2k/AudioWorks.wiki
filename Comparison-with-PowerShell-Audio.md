@@ -27,6 +27,7 @@ For simplicity, we reduced the number of cmdlets by focusing on those that consu
 * Runs on PowerShell Core 6.1+ (Windows, MacOS and Linux), in addition to Windows PowerShell 5.1
 * Simpler installation and updates via PowerShellGet
   * No dependency on Microsoft Visual C++ Runtime
+  * Can be installed in the user profile (no administrator rights required)
   * Extensions are [automatically updated at runtime](../Managing-Extensions)
 * Fine-grained progress reporting
 * Uses less memory
