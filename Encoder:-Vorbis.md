@@ -1,4 +1,4 @@
-A managed wrapper for the [Ogg Vorbis Encoder](https://xiph.org/vorbis/doc/). On Windows, AudioWorks includes libvorbis 1.3.6, with the aoTuV beta6.03 (2018) quality enhancements as well as the Lancer performance patch.
+A managed wrapper for the [Ogg Vorbis Encoder](https://xiph.org/vorbis/doc/). On Windows, AudioWorks includes libvorbis 1.3.6, with the aoTuV beta6.03 (2018) quality enhancements as well as the Lancer performance patch. On MacOS, this encoder currently uses the official (unpatched) libvorbis 1.3.6. On Linux, the system-installed library is used.
 
 Ogg Vorbis is an open-source lossy codec managed by the [Xiph.Org Foundation](http://xiph.org). It is fairly well supported by players, although hardware support is limited. Comparable to MP3, it is considered technologically inferior to Xiph.Org's own newer Opus codec, which can achieve better quality at lower bit rates. Microsoft Windows 10 support is available via the [Web Media Extensions app](https://www.microsoft.com/en-us/p/web-media-extensions/9n5tdp8vcmhs).
 
