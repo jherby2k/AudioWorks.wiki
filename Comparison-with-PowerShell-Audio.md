@@ -30,23 +30,23 @@ For simplicity, we reduced the number of cmdlets by focusing on those that consu
   * Extensions are [automatically updated at runtime](../Managing-Extensions)
 * Fine-grained progress reporting
 * Uses less memory
-* Faster encoding:
+* Faster encoding (particularly to Ogg Vorbis and to/from Wave):
 
 from|to Wave|to FLAC|to ALAC|to MP3|to AAC|to Vorbis
 -|-|-|-|-|-|-
-Wave|610%|118%|31%|35%|20%|51%
-FLAC|107%|-29%|7%|19%|15%|43%
-ALAC|61%|-28%|2%|35%|15%|47%
+Wave|651%|84%|38%|32%|20%|60%
+FLAC|110%|29%|3%|8%|3%|40%
+ALAC|78%|16%|0%|37%|11%|47%
 
 * Faster analysis:
 
 from|ReplayGain 2.0
 -|-
-Wave|357%
-FLAC|50%
-ALAC|36%
+Wave|240%
+FLAC|23%
+ALAC|30%
 
-(Performance comparisons done on PowerShell 6.1 (x64), Windows 10 build 17763, with an Intel Core i7-4770, 16 GB of RAM and SSD storage)
+Performance comparison is AudioWorks on PowerShell Core 6.1 versus PowerShell Audio on Windows PowerShell 5.1. All tests performed on Windows 10 build 17763, with an Intel Core i7-4770, 16 GB of RAM and SSD storage.
 
 ## Bug Fixes
 * Corrected ReplayGain 2.0 album results
