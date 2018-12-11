@@ -1,4 +1,4 @@
-A managed wrapper for the [Lame MP3 Encoder](http://lame.sourceforge.net/). On Windows, AudioWorks includes libmp3lame version 3.100.
+A managed wrapper for the [Lame MP3 Encoder](http://lame.sourceforge.net/). On Windows and MacOS, AudioWorks includes libmp3lame version 3.100. On Linux, the system-installed library is used.
 
 Lame is considered the highest quality MP3 encoder available. MP3 is probably the most common and supported audio format in existence, but is technologically inferior to newer lossy formats such as AAC (which reaches acceptable quality at lower bit rates).
 
