@@ -1,4 +1,4 @@
-A managed wrapper for the reference implementation of the [Free Lossless Audio Codec](https://xiph.org/flac/). On Windows, AudioWorks includes libFLAC version 1.3.2.
+A managed wrapper for the reference implementation of the [Free Lossless Audio Codec](https://xiph.org/flac/). On Windows, AudioWorks includes the official libFLAC version 1.3.2 (with updates).
 
 FLAC is the most common and widely-supported lossless audio format. It is supported natively on most flavors of Linux and on Windows 10, but not by iTunes (which favors ALAC).
 
