@@ -1,7 +1,7 @@
 This is a list of API changes and improvements versus PowerShell Audio.
 
 ## Cmdlet Changes
-We reduced the number of cmdlets by focusing on those that consume and emit AudioFile objects.
+For simplicity, we reduced the number of cmdlets by focusing on those that consume and emit AudioFile objects.
 
 ### Removed or Replaced Cmdlets
 * `Clear-AudioFileMetadata` (replaced with `Clear-AudioMetadata`)
@@ -21,6 +21,7 @@ We reduced the number of cmdlets by focusing on those that consume and emit Audi
 * `Measure-AudioFile` now does ReplayGain 2.0 (EBU R.128-based) by default; ReplayGain 1.0 is no longer available.
 * Bitmap cover art is now automatically converted to lossless (PNG) format.
 * Cover art is automatically converted to lossy (JPEG) when exporting to a lossy audio format.
+* Apple's SoundCheck tags are no longer recognized by iTunes. Therefore, this feature has been removed.
 
 ## General Improvements
 * Runs on PowerShell Core 6.1+ (Windows, MacOS and Linux), in addition to Windows PowerShell 5.1
