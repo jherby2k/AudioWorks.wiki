@@ -36,17 +36,17 @@ For simplicity, we reduced the number of cmdlets by focusing on those that consu
 
 from|to Wave|to FLAC|to ALAC|to MP3|to AAC|to Vorbis
 -|-|-|-|-|-|-
-Wave|1039%|135%|37%|35%|26%|74%
-FLAC|207%|49%|9%|12%|10%|47%
-ALAC|108%|28%|4%|42%|15%|58%
+Wave|966%|109%|48%|24%|20%|59%
+FLAC|184%|47%|27%|15%|13%|44%
+ALAC|93%|25%|20%|34%|15%|53%
 
 * Faster analysis:
 
 from|ReplayGain 2.0
 -|-
-Wave|269%
-FLAC|45%
-ALAC|38%
+Wave|239%
+FLAC|49%
+ALAC|33%
 
 Performance comparison is AudioWorks on PowerShell Core 6.1 versus PowerShell Audio on Windows PowerShell 5.1. All tests performed on Windows 10 build 17763, with an Intel Core i7-4770, 16 GB of RAM and SSD storage.
 
