@@ -29,6 +29,7 @@ For simplicity, we reduced the number of cmdlets by focusing on those that consu
   * No dependency on Microsoft Visual C++ Runtime
   * Can be installed in the user profile (no administrator rights required)
   * Extensions are [automatically updated at runtime](../Managing-Extensions)
+* Tab completion and dynamic parameters enhance discoverability
 * Pre-allocation for most encoding formats (to avoid file fragmentation)
 * Fine-grained progress reporting
 * Uses less memory
