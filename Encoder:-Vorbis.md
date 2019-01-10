@@ -13,12 +13,12 @@ Sets the desired quality level. 5 is generally considered transparent to most li
 ### BitRate
 Default: none (45 = lowest quality / smallest files, 500 = highest quality / largest files)
 
-Sets a desired bit rate (in kilobits per second) rather than a quality level. By default this still uses an unconstrained variable bit rate by default. See the Managed option for more detail.
+Sets a desired bit rate (in kilobits per second) rather than a quality level. By default this still uses an unconstrained variable bit rate. See the Managed option for more detail.
 
 ### Managed
 Default: false (Accepted values: true, false)
 
-Enabling this setting instructs the encoder to apply constrains to the bit rate. This tends to both slow down encoding and negatively affect sound quality, but may be necessary in certain specialized cases. Only valid when used in conjunction with BitRate.
+Enabling this setting instructs the encoder to apply constraints to the bit rate. This tends to both slow down encoding and negatively affect sound quality, but may be necessary in certain specialized cases. Only valid when used in conjunction with BitRate.
 
 ### ApplyGain
 Default: none (Accepted values: Track, Album)
