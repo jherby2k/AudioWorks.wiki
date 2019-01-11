@@ -13,7 +13,7 @@ Sets the desired quality level. 5 is generally considered transparent to most li
 ### BitRate
 Default: none (45 = lowest quality / smallest files, 500 = highest quality / largest files)
 
-Sets a desired bit rate (in kilobits per second) rather than a quality level. By default this still uses an unconstrained variable bit rate. See the Managed option for more detail.
+Sets a desired bit rate (in kilobits per second) rather than a quality level. The bit rate can still vary over time in response to the audio's complexity. To force a constant bit rate, also set ForceCBR to true.
 
 ### ForceCBR
 Default: false (Accepted values: true, false)
