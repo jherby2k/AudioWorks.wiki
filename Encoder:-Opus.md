@@ -13,7 +13,7 @@ Sets a desired bit rate, in kilobits per second. This bit rate varies over time,
 ### ControlMode
 Default: Variable (Accepted values: Variable, Constrained, Constant)
 
-Configures the bit rate control mode. By default, an unconstrained variable bit rate is used. This variation can be limited with "Constrained" or disabled entirely by using a constant bitrate.
+Configures the bit rate control mode. By default, an unconstrained variable bit rate is used. Normally an unconstrained bit rate achieves the highest quality. Constrained and Constant bit rates should typically be used only for certain specialized cases.
 
 ### SerialNumber
 Default: random (Accepted values: any 32-bit number)
