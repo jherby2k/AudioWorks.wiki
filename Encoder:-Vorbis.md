@@ -15,10 +15,10 @@ Default: none (45 = lowest quality / smallest files, 500 = highest quality / lar
 
 Sets a desired bit rate (in kilobits per second) rather than a quality level. By default this still uses an unconstrained variable bit rate. See the Managed option for more detail.
 
-### Managed
+### ForceCBR
 Default: false (Accepted values: true, false)
 
-Enabling this setting instructs the encoder to apply constraints to the bit rate. This tends to both slow down encoding and negatively affect sound quality, but may be necessary in certain specialized cases. Only valid when used in conjunction with BitRate.
+This setting prevents the bit rate from varying over time. This almost always negatively affects sound quality, but may be necessary in certain specialized cases. Only valid when used in conjunction with BitRate.
 
 ### ApplyGain
 Default: none (Accepted values: Track, Album)
