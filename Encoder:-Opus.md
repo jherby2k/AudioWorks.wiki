@@ -1,6 +1,6 @@
 A managed wrapper for the [Opus Encoder](https://opus-codec.org/). On Windows, AudioWorks includes libopus 1.3 and libopusenc 0.2.1. This extension specifically works with Opus audio streams stored in an Ogg container (.opus files).
 
-Opus is a royalty-free open-source lossy codec maintained by the [Xiph.Org Foundation](http://xiph.org) and partly developed by Skype (now Microsoft). It is well supported by modern web browsers, although hardware and player support is limited. Opus achieves very high quality at surprisingly low bitrates, and is considered technologically superior to most other codecs for both voice and music.
+Opus is a royalty-free open-source lossy codec maintained by the [Xiph.Org Foundation](http://xiph.org) and partly developed by Skype (now Microsoft). It is well supported by modern web browsers, although hardware and player support is limited. Opus achieves very high quality at surprisingly low bitrates, and is considered technologically superior to most other codecs for both voice and music. Microsoft Windows 10 support is available via the [Web Media Extensions app](https://www.microsoft.com/en-us/p/web-media-extensions/9n5tdp8vcmhs).
 
 ## Encoder settings
 The default settings are similar to the reference encoder (opusenc.exe on Windows).
@@ -8,7 +8,12 @@ The default settings are similar to the reference encoder (opusenc.exe on Window
 ### BitRate
 Default: varies by input (6 = lowest quality / smallest files, 510 = highest quality / largest files)
 
-Sets a desired bit rate, in kilobits per second. This bitrate varies over time, by default.
+Sets a desired bit rate, in kilobits per second. This bit rate varies over time, by default.
+
+### ControlMode
+Default: Variable (Accepted values: Variable, Constrained, Constant)
+
+Configures the bit rate control mode. By default, an unconstrained variable bit rate is used. This variation can be limited with "Constrained" or disabled entirely by using a constant bitrate.
 
 ### SerialNumber
 Default: random (Accepted values: any 32-bit number)
