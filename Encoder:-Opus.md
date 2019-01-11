@@ -8,12 +8,17 @@ The default settings are similar to the reference encoder (opusenc.exe on Window
 ### BitRate
 Default: varies by input (6 = lowest quality / smallest files, 510 = highest quality / largest files)
 
-Sets a desired bit rate, in kilobits per second. This bit rate varies over time, by default.
+Sets a desired bit rate, in kilobits per second.
 
 ### ControlMode
 Default: Variable (Accepted values: Variable, Constrained, Constant)
 
 Configures the bit rate control mode. By default, an unconstrained variable bit rate is used. Normally an unconstrained bit rate achieves the highest quality. Constrained and Constant bit rates should typically be used only for certain specialized cases.
+
+## SignalType
+Default: Music (Accepted values: Music, Speech)
+
+Provides a hint to the encoder indicating whether the audio signal contains music or speech. Only affects the output at low bit rates (less than 64Kbps).
 
 ### SerialNumber
 Default: random (Accepted values: any 32-bit number)
