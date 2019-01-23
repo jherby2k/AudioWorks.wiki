@@ -15,10 +15,15 @@ Default: Variable (Accepted values: Variable, Constrained, Constant)
 
 Configures the bit rate control mode. By default, an unconstrained variable bit rate is used. Normally an unconstrained bit rate achieves the highest quality. Constrained and Constant bit rates should typically be used only for certain specialized cases.
 
-## SignalType
+### SignalType
 Default: Music (Accepted values: Music, Speech)
 
 Provides a hint to the encoder indicating whether the audio signal contains music or speech. Only affects the output at low bit rates (less than 64Kbps).
+
+### ApplyGain
+Default: none (Accepted values: Track, Album)
+
+Applies ReplayGain adjustments directly to the Opus stream, attenuating or amplifying as necessary. Note that Opus specifies a standard that is 5 dB quieter than the ReplayGain values used elsewhere in AudioWorks. Useful when you want to affect playback on a device that does not understand the R128_TRACK_GAIN and R128_TRACK_GAIN fields, or when you want to enforce one over the other. When amplifying, the gain will never be increased beyond digital full scale, to avoid clipping. This setting is ignored if ReplayGain metadata is not present.
 
 ### SerialNumber
 Default: random (Accepted values: any 32-bit number)
