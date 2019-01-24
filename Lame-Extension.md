@@ -1,4 +1,4 @@
-This extension provides MP3 encoding.
+This extension provides MP3 encoding functionality.
 
 ## Dependencies
 TBD
