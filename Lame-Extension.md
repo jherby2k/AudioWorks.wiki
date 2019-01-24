@@ -1,7 +1,7 @@
 This extension provides MP3 encoding functionality.
 
 ## Dependencies
-TBD
+[ID3 Extension](ID3-Extension)
 
 ## Release Notes
 TBD
