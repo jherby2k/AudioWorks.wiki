@@ -1,19 +1,19 @@
-[Apple](Apple Extension)
+[Apple](Apple-Extension)
 
-[FLAC](FLAC Extension)
+[FLAC](FLAC-Extension)
 
-[ID3](ID3 Extension)
+[ID3](ID3-Extension)
 
-[Lame](Lame Extension)
+[Lame](Lame-Extension)
 
-[MP3](MP3 Extension)
+[MP3](MP3-Extension)
 
-[MP4](MP4 Extension)
+[MP4](MP4-Extension)
 
-[Opus](Opus Extension)
+[Opus](Opus-Extension)
 
-[ReplayGain](ReplayGain Extension)
+[ReplayGain](ReplayGain-Extension)
 
-[Vorbis](Vorbis Extension)
+[Vorbis](Vorbis-Extension)
 
-[Wave](Extension:-Wave)
+[Wave](Wave-Extension)
