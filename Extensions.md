@@ -1,6 +1,6 @@
 [Apple](Extension:-Apple)
 
-[FLAC](Extension:-FLAC)
+[FLAC](Extension: FLAC)
 
 [ID3](Extension:-ID3)
 
