@@ -1,4 +1,4 @@
-[Apple](Extension:-Apple)
+[[Apple|Extension:-Apple]]
 
 [FLAC](Extension:-FLAC)
 
