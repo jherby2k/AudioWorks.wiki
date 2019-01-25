@@ -6,19 +6,26 @@ TBD
 ## Release Notes
 1.4.0
 * Include Lancer/AoTuV binaries on Ubuntu
+
 1.3.3
-* Fix for an intermittent cover art regression introduced in 1.3.2.
+* Fix for an intermittent cover art regression introduced in 1.3.2
+
 1.3.2
-* Reduce memory allocations when dealing with cover art.
+* Reduce memory allocations when dealing with cover art
+
 1.3.1
-* Fix for a performance regression in 1.3.
+* Fix for a performance regression in 1.3.0
+
 1.3.0
-* Determine sample counts accurately.
+* Determine sample counts accurately
+
 1.2.0
-* API changes for -beta2.
-* Improved pre-allocation estimation.
+* API changes for -beta2
+* Improved pre-allocation estimation
+
 1.1.0
-* Pre-allocation of the entire file to avoid fragmentation and improve performance.
-* Publish debugging symbols with the package.
+* Pre-allocation of the entire file to avoid fragmentation and improve performance
+* Publish debugging symbols with the package
+
 1.0.0
 * Initial public release
