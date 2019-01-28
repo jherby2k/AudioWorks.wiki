@@ -4,6 +4,11 @@ This extension provides Ogg Vorbis encoding, reading and metadata functionality.
 TBD
 
 ## Release Notes
+### 1.5.0
+* API changes for -beta5
+* Changed licensing from LGPL to AGPL
+* Publish link to release notes in the NuGet package
+
 ### 1.4.0
 * Include Lancer/AoTuV binaries on Ubuntu
 
