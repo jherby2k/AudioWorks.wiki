@@ -4,6 +4,11 @@ This extension provides Waveform encoding and decoding functionality.
 TBD
 
 ## Release Notes
+### 1.3.0
+* API changes for -beta5
+* Changed licensing from LGPL to AGPL
+* Publish link to release notes in the NuGet package
+
 ### 1.2.0
 * API changes for -beta2
 
