@@ -4,6 +4,11 @@ This extension provides Opus encoding, reading and metadata functionality.
 TBD
 
 ## Release Notes
+### 1.4.0
+* API changes for -beta5
+* Changed licensing from LGPL to AGPL
+* Publish link to release notes in the NuGet package
+
 ### 1.3.0
 * Add an `ApplyGain` setting to optionally set the global gain
 * Read REPLAYGAIN* fields (but convert them to proper R128* fields when saving)
