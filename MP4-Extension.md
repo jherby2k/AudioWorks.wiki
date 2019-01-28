@@ -9,7 +9,7 @@ TBD
 * Changed licensing from LGPL to AGPL
 * Publish link to release notes in the NuGet package
 * Fix for exception handling when encountering a decoding error
-* Updated System.Text.Encoding.CodePages dependency
+* Updated to latest System.Text.Encoding.CodePages
 
 ### 1.1.0
 * API changes for -beta2
