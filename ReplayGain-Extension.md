@@ -4,6 +4,9 @@ This extension provides ReplayGain 2.0 (EBU R.128-based) loudness analysis as we
 TBD
 
 ## Release Notes
+### 1.2.1
+* Minor modification in API usage to avoid future incompatibility
+
 ### 1.2.0
 * API changes for -beta5
 * Changed licensing from LGPL to AGPL
