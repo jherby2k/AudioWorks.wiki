@@ -4,6 +4,9 @@ This extension provides ID3 version 2.3 and 2.4 metadata functionality for MP3 f
 TBD
 
 ## Release Notes
+### 1.2.1
+* Minor modification in API usage to avoid future incompatibility
+
 ### 1.2.0
 * API changes for -beta5
 * Changed licensing from LGPL to AGPL
