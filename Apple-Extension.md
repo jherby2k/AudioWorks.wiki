@@ -4,6 +4,9 @@ This extension provides AAC encoding and ALAC (Apple Lossless) encoding and deco
 [MP4 Extension](MP4-Extension)
 
 ## Release Notes
+### 1.3.1
+* Minor modification in API usage to avoid future incompatibility
+
 ### 1.3.0
 * API changes for -beta5
 * Changed licensing from LGPL to AGPL
