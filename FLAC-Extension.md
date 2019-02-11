@@ -4,6 +4,9 @@ This extension provides FLAC encoding, decoding and metadata functionality.
 TBD
 
 ## Release Notes
+### 1.3.1
+* Minor modification in API usage to avoid future incompatibility
+
 ### 1.3.0
 * API changes for -beta5
 * Changed licensing from LGPL to AGPL
