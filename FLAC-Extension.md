@@ -4,6 +4,9 @@ This extension provides FLAC encoding, decoding and metadata functionality.
 TBD
 
 ## Release Notes
+### 1.3.2
+* Don't write 0-byte padding blocks when setting Padding to 0
+
 ### 1.3.1
 * Minor modification in API usage to avoid future incompatibility
 
