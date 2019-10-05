@@ -4,6 +4,15 @@ This extension provides Opus encoding, reading and metadata functionality.
 TBD
 
 ## Release Notes
+### 1.7.0
+* Upgraded bundled libopus to version 1.3.1
+
+### 1.6.0
+* Recompiled bundled binaries with latest Visual C++ runtime
+
+### 1.5.0
+* API changes for -beta6
+
 ### 1.4.0
 * API changes for -beta5
 * Changed licensing from LGPL to AGPL
