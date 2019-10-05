@@ -4,6 +4,9 @@ This extension provides basic MP3 reading functionality.
 TBD
 
 ## Release Notes
+### 1.3.0
+* API changes for -beta6
+
 ### 1.2.0
 * API changes for -beta5
 * Changed licensing from LGPL to AGPL
