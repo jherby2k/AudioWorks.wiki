@@ -9,4 +9,4 @@ To obtain an initial set of extensions when automatic downloads are disabled, ei
 1. Download each extension package manually from the `ExtensionRepository` URL listed in `settings.json`.
 1. Change the `ExtensionRepository` URL to a local file system path of your choosing.
 1. [Obtain the NuGet command-line executable](https://www.nuget.org/downloads).
-1. Run `nuget.exe add <downloaded_extension.nupkg> <local_extension_repository>` to install each extension in the directory you created in step 2.
+1. Run `nuget.exe add <downloaded_extension.nupkg> <local_extension_repository> -Expand` to install each extension in the directory you created in step 2.
