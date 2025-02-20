@@ -2,7 +2,7 @@ A managed wrapper for the [Ogg Vorbis Encoder](https://xiph.org/vorbis/doc/). On
 
 Ogg Vorbis is an open-source lossy codec managed by the [Xiph.Org Foundation](http://xiph.org). It is fairly well supported by players, although hardware support is limited. Comparable to MP3, it is now considered technologically inferior to Xiph.Org's own newer Opus codec, which can achieve better quality at lower bit rates. Integrated Windows support is available via the [Web Media Extensions app](https://www.microsoft.com/en-us/p/web-media-extensions/9n5tdp8vcmhs) from Microsoft.
 
-## Encoder settings
+## Settings
 The default settings aim for [perceptual transparency](http://wiki.hydrogenaud.io/index.php?title=Transparency). The default quality level (5) differs from the reference encoder (oggenc.exe on Windows), which uses a default quality of 3.
 
 ### Quality
