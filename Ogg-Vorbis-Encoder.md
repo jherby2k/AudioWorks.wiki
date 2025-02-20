@@ -1,6 +1,6 @@
-A managed wrapper for the [Ogg Vorbis Encoder](https://xiph.org/vorbis/doc/). On Windows, AudioWorks includes libvorbis 1.3.6, with the aoTuV beta6.03 (2018) quality enhancements as well as the Lancer performance patch. On MacOS, this encoder currently uses the official (unpatched) libvorbis 1.3.6. On Linux, the system-installed library is used.
+A managed wrapper for the [Ogg Vorbis Encoder](https://xiph.org/vorbis/doc/). On Windows, AudioWorks includes libvorbis 1.3.7, with the aoTuV beta6.03 (2020) quality enhancements as well as the Lancer performance patch. On MacOS, this encoder currently uses the official (unpatched) libvorbis 1.3.7. On Linux, the system-installed library is used.
 
-Ogg Vorbis is an open-source lossy codec managed by the [Xiph.Org Foundation](http://xiph.org). It is fairly well supported by players, although hardware support is limited. Comparable to MP3, it is considered technologically inferior to Xiph.Org's own newer Opus codec, which can achieve better quality at lower bit rates. Microsoft Windows 10 support is available via the [Web Media Extensions app](https://www.microsoft.com/en-us/p/web-media-extensions/9n5tdp8vcmhs).
+Ogg Vorbis is an open-source lossy codec managed by the [Xiph.Org Foundation](http://xiph.org). It is fairly well supported by players, although hardware support is limited. Comparable to MP3, it is now considered technologically inferior to Xiph.Org's own newer Opus codec, which can achieve better quality at lower bit rates. Integrated Windows support is available via the [Web Media Extensions app](https://www.microsoft.com/en-us/p/web-media-extensions/9n5tdp8vcmhs) from Microsoft.
 
 ## Encoder settings
 The default settings aim for [perceptual transparency](http://wiki.hydrogenaud.io/index.php?title=Transparency). The default quality level (5) differs from the reference encoder (oggenc.exe on Windows), which uses a default quality of 3.
@@ -28,4 +28,4 @@ Applies ReplayGain adjustments directly to the encoded audio, attenuating or amp
 ### SerialNumber
 Default: random (Accepted values: any 32-bit number)
 
-Ogg files contain a randomly-generated serial number by default. This option allows you to override the serial number with a known value. This is usually only useful for testing purposes.
+Ogg files contain a randomly-generated serial number by default. This option allows you to override the serial number with a known value. This is usually only useful for testing purposes, to produce consistent results.
