@@ -1,8 +1,8 @@
-A managed wrapper for the Apple MP4 AAC Encoder. On Windows, AudioWorks requires [iTunes](https://www.apple.com/itunes/) (or, at minimum, the Apple Application Support package, which can be extracted from the iTunes installer using a tool such as 7-Zip). This encoder is not available on Linux.
+A managed wrapper for the Apple MP4 AAC Encoder. On Windows, CoreAudioToolbox.dll is required. This encoder is not available on Linux.
 
-The iTunes AAC encoder is considered one of the highest quality AAC encoders available. MP4 AAC is widely supported, and is an excellent choice for lossy compression.
+The iTunes AAC encoder is the highest quality AAC encoder available. MP4 AAC is widely supported, and is an excellent choice for lossy compression.
 
-## Encoder settings
+## Settings
 The default settings aim for [perceptual transparency](http://wiki.hydrogenaud.io/index.php?title=Transparency), rather than a specific compression ratio. A true variable bitrate is therefore the default.
 
 ### VBRQuality
