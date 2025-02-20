@@ -1,4 +1,4 @@
-A managed wrapper for the Apple Lossless Audio Codec. On Windows, AudioWorks requires [iTunes](https://www.apple.com/itunes/) (or, at minimum, the Apple Application Support package, which can be extracted from the iTunes installer using a tool such as 7-Zip). This encoder is not available on Linux.
+A managed wrapper for the Apple Lossless Audio Codec. On Windows, CoreAudioToolbox.dll is required. This encoder is not available on Linux.
 
 As a lossless format, ALAC is comparable to FLAC in compression ratio. It is somewhat less commonly supported than FLAC, although it is well supported on MacOS and iOS. It is also supported on Windows 10.
 
