@@ -1,5 +1,6 @@
 [Home](Home)
 
-[Extensions](Extensions)
+[Encoder Settings](EncoderSettings)
+
 
 [API Documentation](API-Documentation)
