@@ -2,7 +2,7 @@ A managed wrapper for the [Opus Encoder](https://opus-codec.org/). On Windows an
 
 Opus is a royalty-free open-source lossy codec maintained by the [Xiph.Org Foundation](http://xiph.org) and partly developed by Skype (now Microsoft). It is well supported by modern web browsers, although hardware and player support is limited. Opus achieves very high quality at surprisingly low bitrates, and is considered technologically superior to most other codecs for both voice and music. Integrated Windows support is available via the [Web Media Extensions app](https://www.microsoft.com/en-us/p/web-media-extensions/9n5tdp8vcmhs) from Microsoft.
 
-## Encoder settings
+## Settings
 The default settings are similar to the reference encoder (opusenc.exe on Windows).
 
 ### BitRate
