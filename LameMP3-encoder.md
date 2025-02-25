@@ -31,9 +31,9 @@ Default: 2.3 (Accepted values: 2.3, 2.4)
 The ID3 tag version to use. 2.3 is the most compatible. iTunes writes version 2.4 tags by default, but can read both. Windows Explorer supports version 2.4 tags as of Windows 10 version 1703. Ignored if there is no metadata to write.
 
 ### TagEncoding
-Default: Latin1 (Accepted values: Latin1, UTF16)
+Default: Latin1 _- see below_ (Accepted values: Latin1, UTF16, UTF8)
 
-The text encoding used within the ID3 tag. Latin1 is an 8-bit (extended ASCII) character set (interpreted as [Windows-1252](https://en.wikipedia.org/wiki/Windows-1252) by convention) suitable for metadata in the Latin alphabet. UTF16 is a 16-bit encoding that supports almost all characters, but may not be supported on all devices. Ignored if there is no metadata to write.
+The text encoding used within the ID3 tag. Latin1 is an 8-bit (extended ASCII) character set (interpreted as [Windows-1252](https://en.wikipedia.org/wiki/Windows-1252) by convention) suitable for metadata in the Latin alphabet. UTF16 and UTF8 support multi-byte characters, but may not be supported on all devices. UTF8 is only supported with tag version 2.4, so setting it will write a version 2.4 tag. _A UTF encoding is automatically chosen when multi-byte metadata is detected._ This option is ignored if there is no metadata to write.
 
 ### TagPadding
 Default: 2048 (0 = disabled, 16775369 = maximum)
