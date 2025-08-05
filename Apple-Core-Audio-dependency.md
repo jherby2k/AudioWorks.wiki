@@ -6,7 +6,7 @@ For AAC and Apple Lossless (ALAC) support on Windows, the Apple extension (Audio
 ### Just install iTunes
 
 iTunes is no longer maintained by Apple, but as of Feburary 2025 it is still available from their website.
-1. Go to [the iTunes download page](https://www.apple.com/itunes), ignore the recommendation to visit the Windows Store, scroll down to Looking for other versions and download `iTunes64Setup.exe`.
+1. Go to [the iTunes download page](https://www.apple.com/itunes), ignore the recommendation to visit the Windows Store, scroll down to **Looking for other versions** and download `iTunes64Setup.exe`.
 
 ### Extract the required libraries using a script
 
@@ -27,6 +27,6 @@ Note: If you have the [latest Microsoft Visual C++ Redistributables](https://lea
 * `libicuuc.dll`
 * `objc.dll`
 
-## Install Apple Application Support
+### Install Apple Application Support
 
 If you have an older iTunes (<= 12.10.8.5) iCloud or QuickTime installer, you can extract `AppleApplicationSupport64.msi` and/or `AppleApplicationSupport64.msi` (32-bit version) from the .exe using 7-zip, then just install that. AudioWorks will locate the required libraries under `C:\Program Files\Common Files\Apple`.
